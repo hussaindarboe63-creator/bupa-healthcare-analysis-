@@ -17,7 +17,7 @@ An end-to-end [Microsoft Power BI](https://www.microsoft.com/power-bi) project a
 ---
 
 ### Data Model (Power BI)
-![Power BI Data Model](Bupa_Daily_Tasks_Submissions_v2/13_Week2_Fri_Power_BI_Development/Data%Model%(Power%BI).png)
+![Power BI Data Model](Bupa_Daily_Tasks_Submissions_v2/07_Week1_Mon_Data_Modeling_and_Realtionship_Design/Data%Model%(Power%BI).png)
 
 The model centers on `ServiceInteractions` as the core fact table, linked one-to-many (`1:*`) to `Calendar Dim` (`Date` → `InteractionDate`) and `Patients` (`PatientID`, hidden from report view), with `SurveyResponses` and `Complaints` connected downstream on `InteractionID` to track satisfaction scores, survey completion, and resolution status.
 
