@@ -18,16 +18,14 @@ An end-to-end [Microsoft Power BI](https://www.microsoft.com/power-bi) project a
 
 ## Dashboard Preview
 
-> Replace the image filenames below (`page1.png`, `page2.png`, `page3.png`) with the exact filenames you uploaded into folder `13_Week2_Fri_Power_BI_Development` so they display inline.
-
 ### Page 1 — 2025 Executive Overview
-![2025 Executive Overview](Bupa_Daily_Tasks_Submissions_v2/13_Week2_Fri_Power_BI_Development/page1.png)
+![2025 Executive Overview](Bupa_Daily_Tasks_Submissions_v2/13_Week2_Fri_Power_BI_Development/Screenshot%202026-12-24%20012825.png)
 
 ### Page 2 — 2025 Service Drivers & Diagnostics
-![2025 Service Drivers and Diagnostics](Bupa_Daily_Tasks_Submissions_v2/13_Week2_Fri_Power_BI_Development/page2.png)
+![2025 Service Drivers and Diagnostics](Bupa_Daily_Tasks_Submissions_v2/13_Week2_Fri_Power_BI_Development/Screenshot%202026-12-24%20012851.png)
 
 ### Page 3 — 2025 Complaints & Action Tracker
-![2025 Complaints and Action Tracker](Bupa_Daily_Tasks_Submissions_v2/13_Week2_Fri_Power_BI_Development/page3.png)
+![2025 Complaints and Action Tracker](Bupa_Daily_Tasks_Submissions_v2/13_Week2_Fri_Power_BI_Development/Screenshot%202026-12-24%20012922.png)
 
 ---
 
