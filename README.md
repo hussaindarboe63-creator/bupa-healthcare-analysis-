@@ -4,6 +4,12 @@ An end-to-end [Microsoft Power BI](https://www.microsoft.com/power-bi) project a
 
 ---
 
+## Background Story
+
+I built this project as a hands-on portfolio case study to practice turning messy, multi-table healthcare service data into decisions an operations team can actually use. Using a simulated, anonymised 2025 Bupa Healthcare dataset across 15 structured daily tasks, I set out to answer three practical questions: where patients are waiting longest, what drives satisfaction or dissatisfaction, and where complaint resolution is lagging. Along the way, I cleaned and modeled the data in Power BI—handling null ratings, calendar alignment, and relationship design—before building a three-page report and publishing the deliverables to GitHub.
+
+---
+
 ## Key Headline KPIs (2025 Baseline)
 
 | Metric | Value | Notes |
